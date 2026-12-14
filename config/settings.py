@@ -29,6 +29,7 @@ SECRET_KEY = os.getenv("SECRET_KEY")
 
 DEBUG = os.getenv("DEBUG", "False") == "True"
 ALLOWED_HOSTS = ["127.0.0.1", "localhost", ".onrender.com"]
+CSRF_TRUSTED_ORIGINS = ["https://*.onrender.com"]
 
 # SECURITY WARNING: don't run with debug turned on in production!
 
