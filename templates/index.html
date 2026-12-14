@@ -1,0 +1,424 @@
+{%load static%}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Euticus Kamau | Software Developer portfolio. Explore projects in AI, web development, networking, automation and software engineering."
+    />
+    <meta name="author" content="Euticus Kamau" />
+    <meta name="theme-color" content="#0b1020" />
+    <meta
+      name="google-site-verification"
+      content="8lpPN25gu7nM0YoQjfn58uHgeYOa049CZfgemVnZYyM"
+    />
+    <meta
+      name="google-site-verification"
+      content="15c1wkDDIx2YvSkC1ZKYPIyc_HnqwjAikvoa4epfmUo"
+    />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://w3.org' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+ 
+    <title>Euticus Kamau | Software Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}" />
+  </head>
+
+  <body>
+    <div class="page-glow page-glow-one"></div>
+    <div class="page-glow page-glow-two"></div>
+
+    <header class="site-header" id="top">
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Euticus Kamau home">
+          <span class="brand-mark">&lt;/&gt;</span>
+          <span>Euticus<span class="brand-accent">Dev</span></span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav-menu" id="navMenu">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#contact" class="nav-cta">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="eyebrow">
+              <span class="status-dot"></span> Software Developer • Kenya
+            </p>
+
+            <h1>
+              Building software that turns
+              <span class="gradient-text">ideas into systems.</span>
+            </h1>
+
+            <p class="hero-description">
+              I'm <strong>Euticus Kamau</strong>, a Computer Science student and
+              software developer focused on building practical web applications,
+              AI-powered tools, automation and network-aware systems.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary"
+                >Explore My Work <span>↗</span></a
+              >
+              <a href="mailto:euticus.dev@gmail.com" class="btn btn-secondary"
+                >Let's Talk</a
+              >
+            </div>
+
+            <div class="hero-links">
+              <a
+                href="https://github.com/euticusdev"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub ↗</a
+              >
+              <a
+                href="https://www.linkedin.com/in/euticus-kamau-9377a3433"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn ↗</a
+              >
+              <a href="mailto:euticus.dev@gmail.com">Email ↗</a>
+            </div>
+          </div>
+
+          <div class="hero-card reveal">
+            <div class="terminal-window">
+              <div class="terminal-bar">
+                <span></span><span></span><span></span>
+                <small>euticus@dev:~</small>
+              </div>
+              <div class="terminal-body">
+                <p><span class="terminal-prompt">$</span> whoami</p>
+                <p class="terminal-output">Euticus Kamau</p>
+                <p><span class="terminal-prompt">$</span> role</p>
+                <p class="terminal-output">Software Developer</p>
+                <p><span class="terminal-prompt">$</span> focus</p>
+                <p class="terminal-output">Web • AI • APIs • Systems</p>
+                <p><span class="terminal-prompt">$</span> status</p>
+                <p class="terminal-output success">● Building & learning</p>
+                <span class="cursor"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container hero-stats reveal">
+          <div class="stat"><strong>5+</strong><span>Projects</span></div>
+          <div class="stat">
+            <strong>2029</strong><span>Expected Graduation</span>
+          </div>
+          <div class="stat"><strong>CS</strong><span>Academic Focus</span></div>
+          <div class="stat"><strong>∞</strong><span>Things to Build</span></div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section" id="about">
+        <div class="container two-column">
+          <div class="section-heading reveal">
+            <p class="eyebrow">01 / About</p>
+            <h2>
+              A developer who likes building
+              <span class="gradient-text">real things.</span>
+            </h2>
+          </div>
+
+          <div class="about-content reveal">
+            <p>
+              I'm a Computer Science student at
+              <strong>Murang'a University of Technology</strong>
+              with a strong interest in software development and practical
+              problem solving.
+            </p>
+            <p>
+              I enjoy taking an idea from a rough concept to a working system.
+              My projects span AI-powered applications, web development, APIs,
+              networking, automation and client-server systems.
+            </p>
+            <p>
+              My approach is simple:
+              <strong>build, learn, test, document, improve.</strong>
+              Every project is an opportunity to understand the technology
+              underneath it, not just make the interface look good.
+            </p>
+
+            <div class="about-pills">
+              <span>Problem Solving</span>
+              <span>Continuous Learning</span>
+              <span>Software Engineering</span>
+              <span>Open Source</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section section-alt" id="skills">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <p class="eyebrow">02 / Skills</p>
+            <h2>My technical toolbox</h2>
+            <p>Technologies and areas I use while building and learning.</p>
+          </div>
+
+          <div class="skills-grid">
+            {% for category in skill_categories %}
+            <article class="skill-card reveal">
+              <div class="skill-icon">{{category.icon}}</div>
+              <h3>{{category.name}}</h3>
+              <p>{{category.description}}</p>
+              <div class="tags">
+                {% for skill in category.skill_list%}
+                <span>{{skill}}</span>
+                {% endfor %}
+              </div>
+            </article>
+            {% endfor %}
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="projects-header reveal">
+            <div class="section-heading">
+              <p class="eyebrow">03 / Projects</p>
+              <h2>Things I've been building.</h2>
+              <p>
+                Selected projects that show how I learn by turning ideas into
+                working software.
+              </p>
+            </div>
+            <a
+              class="text-link"
+              href="https://github.com/euticusdev"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View GitHub ↗</a
+            >
+          </div>
+
+          <div class="projects-grid">
+          {% for project in projects %}
+            <article class="project-card {% if project.is_featured %}project-featured{% endif %} reveal">
+              <div class="project-number">{{ forloop.counter|stringformat:"02d" }}</div>
+              <div class="project-top">
+                <span class="project-type">{{ project.category }}</span>
+                <span class="project-status">{{ project.status }}</span>
+              </div>
+              <h3>{{project.title}}</h3>
+              {% if project.subtitle %}
+              <p class="project-subtitle">
+                {{ project.subtitle }}
+              </p>
+              {% endif %}
+              
+              <p>
+              {{ project.description }}
+              </p>
+              <div class="tags">
+                {% for tech in project.tech_list %}
+                <span>{{tech}}</span>
+                {% endfor %}
+              </div>
+              <div class="project-links">
+              {% if project.github_url %}
+                <a
+                  href="{{ project.github_url }}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub ↗</a
+                >
+                {% endif %}
+                {% if project.live_url %}
+                <a
+                  href="{{ project.live_url }}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo ↗</a
+                >
+                {% endif %}
+              </div>
+            </article>
+            {% endfor %}
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="section section-alt" id="experience">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">04 / Experience</p>
+            <h2>Experience beyond the classroom.</h2>
+          </div>
+
+          <div class="timeline">
+          {% for exp in experience %}
+            <article class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">{{exp.duration}}</div>
+              <div class="timeline-card">
+                <span class="project-type">{{ exp.category }}</span>
+                <h3>{{ exp.role }}</h3>
+                <h4>{{exp.company}}</h4>
+                <p>
+                  {{ exp.description }}
+                </p>
+              </div>
+            </article>
+            {% endfor %}
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="section" id="education">
+        <div class="container two-column">
+          <div class="section-heading reveal">
+            <p class="eyebrow">05 / Education</p>
+            <h2>Learning the foundations, then building on them.</h2>
+          </div>
+
+          <div class="education-list reveal">
+            <article class="education-card">
+              <div class="education-icon">🎓</div>
+              <div>
+                <span class="education-period">2025 – 2029</span>
+                <h3>BSc Computer Science</h3>
+                <p>Murang'a University of Technology</p>
+                <span class="education-detail"
+                  >Current: Second Year, First Semester</span
+                >
+              </div>
+            </article>
+
+            <article class="education-card">
+              <div class="education-icon">📘</div>
+              <div>
+                <span class="education-period">Secondary Education</span>
+                <h3>KCSE · B+</h3>
+                <p>St. John School Kanunga</p>
+              </div>
+            </article>
+
+            <article class="education-card">
+              <div class="education-icon">💻</div>
+              <div>
+                <span class="education-period">2025</span>
+                <h3>Computer Packages</h3>
+                <p>Petanns Driving School & Computer College</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS -->
+      <section class="section section-alt" id="certifications">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <p class="eyebrow">06 / Certifications</p>
+            <h2>Proof of continuous learning.</h2>
+          </div>
+
+          <div class="cert-grid">
+          {% for cert in certifications %}
+            <article class="cert-card reveal">
+              <div class="cert-icon">{{ cert.icon }}</div>
+              <div>
+                <span>{{ cert.issuer }} . {{cert.date_earned}}</span>
+                <h3>{{ cert.title }}</h3>
+                <p>
+                  {{cert.description}}
+                </p>
+              </div>
+            </article>
+            {% endfor %}
+
+          </div>
+
+          <p class="cert-note reveal">
+            More certifications will be added as I continue learning and
+            building.
+          </p>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section contact-section" id="contact">
+        <div class="container contact-box reveal">
+          <div>
+            <p class="eyebrow">07 / Contact</p>
+            <h2>Have an idea worth building?</h2>
+            <p>
+              Whether it's a software project, collaboration, internship
+              opportunity or a technical conversation, feel free to reach out.
+            </p>
+            {% if messages %}
+            {% for message in messages %}
+            <p class ="terminal-output success" style ="margin-top: 1rem;">● {{ message }}</p>
+            {% endfor %}
+            {% endif %}
+            <div class="contact-actions" style="margin-top: 1.5rem;">
+            <a href="https://github.com/euticusdev" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/euticusdev" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
+          </div>
+          </div>
+
+          <form method="POST" action="{% url 'home' %}#contact" class="contact-form">
+          {% csrf_token %}
+          <input type="text" name="name" placeholder="Your Name" required class="form-input"
+          <input type="email" name="email" placeholder="Your Email" required class="form-input">
+          <input type="text" name="subject" placeholder="subject" class="form-input">
+          <textarea name="message" rows="4" placeholder="Tell me about your project or opportunity..."required class="form-input" style="resize: vertical;"></textarea>
+          <button type ="submit" class="btn btn-primary" style="align-self: flex-start; cursor: pointer;">Send Message ↗</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="#home">
+          <span class="brand-mark">&lt;/&gt;</span>
+          <span>Euticus<span class="brand-accent">Dev</span></span>
+        </a>
+        <p>
+          © <span id="year"></span> Euticus Kamau. Built with Python, Django, HTML, CSS & JavaScript.
+        </p>
+        <a href="#top" class="back-top" aria-label="Back to top">↑</a>
+      </div>
+    </footer>
+
+    <script src="{% static 'js/script.js' %}"></script>
+  </body>
+</html>
